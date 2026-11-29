@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:mediatool="urn:mediatool:appcast" version="2.0"><channel><title>MediaTool</title><link>https://github.com/VladislavTimofeev/MediaTool-releases</link><description>Обновления MediaTool</description><language>ru</language><item><title>Версия 1.1.0</title><pubDate>Sun, 29 Nov 2026 18:16:31 +0000</pubDate><link>https://github.com/VladislavTimofeev/MediaTool-releases/releases/tag/app-v1.1.0</link><sparkle:version>1</sparkle:version><sparkle:shortVersionString>1.1.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="markdown"><![CDATA[## Что нового в MediaTool 1.1.0
+
+- Встроенная система автоматических обновлений на базе Sparkle.
+- Новое окно «Обновления» с информацией о текущей версии и доступных обновлениях.
+- Автоматическая проверка наличия новых версий.
+- Возможность скачать и установить обновление непосредственно из приложения.
+- Криптографическая проверка подписей EdDSA для ленты обновлений и архивов приложения.
+- Автоматический перенос настройки папки результатов из предыдущей версии.
+
+## Первая установка
+
+- Скачайте ZIP-архив MediaTool и распакуйте его.
+- Перенесите MediaTool.app в папку «Программы».
+- При первом запуске macOS может предупредить, что разработчик не проверен.
+- Если приложение скачано из официального репозитория MediaTool, разрешите запуск через «Системные настройки» → «Конфиденциальность и безопасность» → «Всё равно открыть».
+- Последующие обновления можно устанавливать непосредственно из MediaTool.
+
+После проверки работоспособности новой версии и сохранности настроек предыдущую версию приложения можно удалить.
+]]></description><enclosure url="https://github.com/VladislavTimofeev/MediaTool-releases/releases/download/app-v1.1.0/MediaTool-1.1.0.zip" length="2713211" type="application/octet-stream" sparkle:edSignature="TuRMN0VMBqBvOG7jxFYRT9zysT/PsjdR9RPiBo9++G/pgXEk4Pd7BMaphqYIb6HICBURpLWhomQwn2u8OhcWBg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
+edSignature: 3wnWaqoGt/Foi5cuSCbkkOv9kMeTJN30Zx3i+g2IcRBiEV/ERhdxpC5FlJ3ZNlgVJ4tmQtrR+bJRLXcWGRkkCQ==
+length: 3131
+-->
