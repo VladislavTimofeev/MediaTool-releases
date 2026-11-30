@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:mediatool="urn:mediatool:appcast" version="2.0"><channel><title>MediaTool</title><link>https://github.com/VladislavTimofeev/MediaTool-releases</link><description>Обновления MediaTool</description><language>ru</language><item><title>Версия 1.1.0</title><pubDate>Sun, 29 Nov 2026 18:16:31 +0000</pubDate><link>https://github.com/VladislavTimofeev/MediaTool-releases/releases/tag/app-v1.1.0</link><sparkle:version>1</sparkle:version><sparkle:shortVersionString>1.1.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="markdown"><![CDATA[## Что нового в MediaTool 1.1.0
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:mediatool="urn:mediatool:appcast" version="2.0"><channel><title>MediaTool</title><link>https://github.com/VladislavTimofeev/MediaTool-releases</link><description>Обновления MediaTool</description><language>ru</language><item><title>Версия 1.2.0</title><pubDate>Mon, 30 Nov 2026 15:10:20 +0000</pubDate><link>https://github.com/VladislavTimofeev/MediaTool-releases/releases/tag/app-v1.2.0</link><sparkle:version>2</sparkle:version><sparkle:shortVersionString>1.2.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="markdown"><![CDATA[## Что нового в MediaTool 1.2.0
+
+- Новый режим **Audio Speed** — замедление аудиофайла с сохранением высоты тона: голос и музыка звучат медленнее, но не ниже.
+- Замедление от 0 до 70 % с шагом 1 % и быстрые пресеты 5, 10, 15, 20 и 25 %. При замедлении больше 50 % приложение предупреждает о возможных искажениях.
+- Предпрослушивание: один и тот же фрагмент (до 15 секунд) можно послушать в исходном виде и после замедления, прежде чем сохранять результат.
+- Наглядное сравнение: форма волны оригинала, расчётная форма после замедления и длительность «было → станет» с разницей.
+- Поддерживаются исходные файлы WAV, MP3, M4A, FLAC, AAC, AIFF и OGG; результат сохраняется в WAV (без потерь), MP3 или M4A.
+- Безопасное сохранение: существующие файлы никогда не перезаписываются — при совпадении имени добавляется `_2`, `_3`…; исходный файл не изменяется, а повреждённый исходник не выдаётся за успешный результат.
+
+## Обратите внимание
+
+- Для режима Audio Speed папка результатов должна находиться на диске, который поддерживает жёсткие ссылки (например, встроенный диск Mac). Если выбрана папка на внешнем диске exFAT/FAT или на сетевом диске, MediaTool сообщит об этом до начала обработки.
+- Режимы Music, Ambient и Shorts работают как прежде.
+
+## Обновление
+
+Установите обновление из окна «Обновления» → «Обновить сейчас». Настройки сохраняются.
+]]></description><enclosure url="https://github.com/VladislavTimofeev/MediaTool-releases/releases/download/app-v1.2.0/MediaTool-1.2.0.zip" length="3110423" type="application/octet-stream" sparkle:edSignature="/jMBC4m8wk5PKGSFVWkc9BSoN9coEcd/PYqboU+8kJ0cECCxCM1o1DhcQOBfat2um0Fo8k02YdVa0rwZIf32CA=="></enclosure></item><item><title>Версия 1.1.0</title><pubDate>Sun, 29 Nov 2026 18:16:31 +0000</pubDate><link>https://github.com/VladislavTimofeev/MediaTool-releases/releases/tag/app-v1.1.0</link><sparkle:version>1</sparkle:version><sparkle:shortVersionString>1.1.0</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion><description sparkle:format="markdown"><![CDATA[## Что нового в MediaTool 1.1.0
 
 - Встроенная система автоматических обновлений на базе Sparkle.
 - Новое окно «Обновления» с информацией о текущей версии и доступных обновлениях.
@@ -19,6 +36,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 
 После проверки работоспособности новой версии и сохранности настроек предыдущую версию приложения можно удалить.
 ]]></description><enclosure url="https://github.com/VladislavTimofeev/MediaTool-releases/releases/download/app-v1.1.0/MediaTool-1.1.0.zip" length="2713211" type="application/octet-stream" sparkle:edSignature="TuRMN0VMBqBvOG7jxFYRT9zysT/PsjdR9RPiBo9++G/pgXEk4Pd7BMaphqYIb6HICBURpLWhomQwn2u8OhcWBg=="></enclosure></item></channel></rss><!-- sparkle-signatures:
-edSignature: 3wnWaqoGt/Foi5cuSCbkkOv9kMeTJN30Zx3i+g2IcRBiEV/ERhdxpC5FlJ3ZNlgVJ4tmQtrR+bJRLXcWGRkkCQ==
-length: 3131
+edSignature: OBg1/WLVeskZZwSY2MnMhnnVWCqUDZAOfAxan6qJeYeLMpCadiJbe1EpH8o6herHrDVzvvsojPEyrdqPdf3JDw==
+length: 6134
 -->
